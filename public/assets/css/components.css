@@ -94,7 +94,7 @@
 }
 
 /* عنوان القسم */
-.section { margin-top: 72px; }
+.section { margin-top: 240px; }
 
 .section-head {
   display: flex;
@@ -129,7 +129,7 @@
 .section-title--sm { font-size: 19px; }
 
 .section-subtitle {
-  margin-top: 4px;
+  margin-top: 10px;
   color: var(--color-text-soft);
   font-size: 15px;
 }

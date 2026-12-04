@@ -61,7 +61,7 @@
     <div class="container">
       <!-- التصنيفات -->
       <section class="section section--first" id="categories-section">
-        <div class="section-head" data-aos="fade-up">
+        <div class="section-head" >
           <h2 class="section-title section-title--sm">استكشف حسب التصنيف</h2>
           <a href="{{ route('search') }}" class="link">عرض الكل <x-icon name="chevron-left" /></a>
         </div>

@@ -2,7 +2,7 @@
   بطاقة غرض (تنستخدم بالرئيسية والبحث والمفضلة والملف الشخصي)
   المتغيرات: $item
 --}}
-<article class="item-card" data-deal="{{ $item->transaction_type }}">
+<article class="item-card" data-aos="fade-up" data-deal="{{ $item->transaction_type }}">
   <div class="item-card__media">
     @if ($item->mainImageUrl())
       <img src="{{ $item->mainImageUrl() }}" alt="{{ $item->title }}" loading="lazy">
